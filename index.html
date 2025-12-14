@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خطوة إلى الجنة</title>
+    <style>
+        /* --- إعدادات التصميم العامة (CSS) --- */
+        
+        :root {
+            /* لوحة الألوان المريحة والهادئة */
+            --primary-green: #3A6B54;  /* أخضر هادئ */
+            --bg-beige: #F9F7F2;       /* بيج فاتح للخلفية */
+            --white: #FFFFFF;
+            --gold: #C5A059;           /* ذهبي خفيف */
+            --text-dark: #333333;
+        }
+
+        body {
+            background-color: var(--bg-beige);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* خطوط واضحة */
+            margin: 0;
+            padding: 0;
+            color: var(--text-dark);
+            line-height: 1.8;
+            text-align: center;
+        }
+
+        /* تنسيق الهيدر */
+        header {
+            background-color: var(--primary-green);
+            color: var(--white);
+            padding: 3rem 1rem;
+            border-bottom: 5px solid var(--gold);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            font-weight: bold;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* الحاوية الرئيسية للمحتوى */
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        /* تنسيق الأقسام (Section Cards) */
+        section {
+            background-color: var(--white);
+            border-radius: 15px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-5px); /* حركة بسيطة عند التمرير */
+        }
+
+        h2 {
+            color: var(--primary-green);
+            border-bottom: 2px solid var(--gold);
+            display: inline-block;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+        }
+
+        /* قائمة الأعمال الصالحة */
+        .deeds-list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .deeds-list li {
+            background-color: #E8F5E9;
+            color: var(--primary-green);
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: bold;
+            border: 1px solid #C8E6C9;
+        }
+
+        /* تنسيق الزر التفاعلي */
+        button {
+            background-color: var(--gold);
+            color: var(--white);
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: background 0.3s;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        button:hover {
+            background-color: #b08d4b;
+        }
+
+        #message-box {
+            margin-top: 20px;
+            font-size: 1.3rem;
+            color: var(--primary-green);
+            font-weight: bold;
+            min-height: 40px;
+            opacity: 0;
+            transition: opacity 0.5s ease-in-out;
+        }
+
+        /* تنسيق الفوتر */
+        footer {
+            background-color: var(--primary-green);
+            color: var(--white);
+            padding: 20px;
+            margin-top: auto;
+            font-size: 0.9rem;
+        }
+
+        /* التجاوب مع الهاتف */
+        @media (max-width: 600px) {
+            header h1 { font-size: 2rem; }
+            section { padding: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. الهيدر -->
+    <header>
+        <h1>خطوة إلى الجنة</h1>
+        <p>✨ بخطوة خير.. نقترب من الجنة ✨</p>
+    </header>
+
+    <div class="container">
+        
+        <!-- 2. قسم عن المبادرة -->
+        <section>
+            <h2>عن المبادرة</h2>
+            <p>
+                موقع "خطوة إلى الجنة" هو مساحة هادئة تهدف للتذكير بجمال القيم الإسلامية وبساطة العمل الصالح.
+                نسعى لنشر الخير والأمل، وتذكير النفس بأن أبسط الأعمال قد تكون سببًا في رضا الله ودخول الجنة.
+            </p>
+        </section>
+
+        <!-- 3. قسم الأعمال الصالحة -->
+        <section>
+            <h2>أبواب الخير اليومية</h2>
+            <ul class="deeds-list">
+                <li>🤲 الصدقة</li>
+                <li>🕌 الصلاة في وقتها</li>
+                <li>📿 ذكر الله</li>
+                <li>🤝 مساعدة الناس</li>
+                <li>👵 بر الوالدين</li>
+                <li>😊 الابتسامة</li>
+            </ul>
+        </section>
+
+        <!-- 4. الزر التفاعلي -->
+        <section>
+            <h2>رسالة لك</h2>
+            <p>اضغط الزر لتحصل على تذكرة طيبة</p>
+            <button onclick="showMotivation()">اضغط هنا للخير</button>
+            <div id="message-box"></div>
+        </section>
+
+    </div>
+
+    <!-- 5. الفوتر -->
+    <footer>
+        <p>اللهم اجعلنا من أهل الجنة، واغفر لنا ولوالدينا وللمسلمين أجمعين.</p>
+        <p style="font-size: 0.8em; margin-top: 5px;">تم التصميم بحب 🤍</p>
+    </footer>
+
+    <!-- --- كود الجافاسكريبت (JavaScript) --- -->
+    <script>
+        // مصفوفة تحتوي على الرسائل التحفيزية
+        const messages = [
+            "جعلها الله في ميزان حسناتك 🌿",
+            "لا تحقرن من المعروف شيئاً ولو أن تلقى أخاك بوجه طلق 😊",
+            "الدال على الخير كفاعله 💫",
+            "استغفر الله.. يفتح لك أبواب الرحمة 🌧️",
+            "صلِ على النبي، تكفى همك ويُغفر ذنبك 💚",
+            "صنائع المعروف تقي مصارع السوء 🛡️",
+            "داووا مرضاكم بالصدقة 🤲"
+        ];
+
+        function showMotivation() {
+            // اختيار رسالة عشوائية
+            const randomIndex = Math.floor(Math.random() * messages.length);
+            const selectedMessage = messages[randomIndex];
+            
+            // الوصول لعنصر العرض
+            const messageBox = document.getElementById("message-box");
+            
+            // تغيير النص
+            messageBox.textContent = selectedMessage;
+            
+            // تأثير الظهور التدريجي
+            messageBox.style.opacity = 0;
+            setTimeout(() => {
+                messageBox.style.opacity = 1;
+            }, 100);
+        }
+    </script>
+
+</body>
+</html>
